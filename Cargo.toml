@@ -1,0 +1,26 @@
+[package]
+name = "rival-line"
+version = "0.1.0"
+edition = "2021"
+description = "Kai — voice-first NPC rival over Twilio Conversation Relay"
+license = "MIT"
+repository = "https://github.com/GoldevLab/rival-line"
+
+[[bin]]
+name = "rival-line"
+path = "src/main.rs"
+
+[dependencies]
+axum = { version = "0.8", features = ["http1", "tokio", "ws", "json", "query", "form"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"] }
+tower-http = { version = "0.6", features = ["fs", "cors", "trace"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "stream"] }
+futures-util = "0.3"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1", features = ["v4"] }
+anyhow = "1"
+dotenvy = "0.15"
+http = "1"

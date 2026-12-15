@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rival Line · Kai</title>
+  <link rel="stylesheet" href="/companion/styles.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/",
+      "@pixiv/three-vrm": "https://cdn.jsdelivr.net/npm/@pixiv/three-vrm@3.1.4/lib/three-vrm.module.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Twilio Voice · Track 2 NPC</p>
+      <h1>Kai is on the line.</h1>
+      <p>Call the Rival Line number. This page is a visual companion for demos — the product is the voice.</p>
+    </header>
+    <section class="stage">
+      <canvas id="vrm-canvas" width="420" height="520"></canvas>
+      <div class="copy">
+        <h2>Undefeated. Unimpressed.</h2>
+        <ul>
+          <li>Ask who he is</li>
+          <li>Ask for his record</li>
+          <li>Say “challenge me”</li>
+          <li>Talk over him — he handles interrupts</li>
+        </ul>
+        <p id="status" class="muted">Loading companion avatar…</p>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/companion/vrm.js"></script>
+</body>
+</html>

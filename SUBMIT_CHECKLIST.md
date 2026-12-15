@@ -6,7 +6,7 @@
 ## Repo / call
 
 - [x] Public repo + LICENSE: https://github.com/GoldevLab/rival-line
-- [ ] Deploy HTTPS with Conversation Relay WS (`TWILIO_SETUP.md`)
+- [x] Deploy HTTPS: https://rival-line-kai.fly.dev/ (`TWILIO_SETUP.md`)
 - [ ] Buy/configure Twilio number → webhook `POST /twiml`
 - [ ] Claim $25 promo before Jan 22
 - [ ] Smoke-test challenge + interrupt

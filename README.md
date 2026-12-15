@@ -51,3 +51,10 @@ MIT
 ## Repository
 
 https://github.com/GoldevLab/rival-line
+
+
+## Live demo
+
+- App: https://rival-line-kai.fly.dev/
+- Companion: https://rival-line-kai.fly.dev/companion/
+- TwiML webhook: `https://rival-line-kai.fly.dev/twiml`

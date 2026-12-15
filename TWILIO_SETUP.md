@@ -12,12 +12,12 @@ Do this before the demo video and Devpost final submit.
 Webhook (Voice A CALL COMES IN):
 
 - Method: `HTTP POST`
-- URL: `https://YOUR_PUBLIC_HOST/twiml`
+- URL: `https://rival-line-kai.fly.dev/twiml`
 
 Env on the server:
 
 ```bash
-PUBLIC_BASE_URL=https://YOUR_PUBLIC_HOST
+PUBLIC_BASE_URL=https://rival-line-kai.fly.dev
 OPENROUTER_API_KEY=...   # or OPENAI_API_KEY
 ```
 
@@ -32,7 +32,7 @@ fly deploy
 ```
 
 Health: `GET /healthz` → `ok`  
-Companion (video only): `https://YOUR_HOST/companion/`
+Companion (video only): `https://rival-line-kai.fly.dev/companion/`
 
 ## 4. Smoke test
 

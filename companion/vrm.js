@@ -4,7 +4,7 @@ import { VRMLoaderPlugin, VRMUtils } from "@pixiv/three-vrm";
 
 // Distinct sample from Lumen Hall's twist sample — different look for independence.
 const VRM_URL =
-  "https://cdn.jsdelivr.net/gh/pixiv/three-vrm@v3.1.4/packages/three-vrm/examples/models/VRM1_Constraint_Twist_Sample.vrm";
+  "https://cdn.jsdelivr.net/gh/vrm-c/UniVRM@v0.128.1/Tests/Models/Alicia_vrm-0.51/AliciaSolid_vrm-0.51.vrm";
 
 const canvas = document.querySelector("#vrm-canvas");
 const status = document.querySelector("#status");

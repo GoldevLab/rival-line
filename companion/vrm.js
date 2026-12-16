@@ -2,9 +2,9 @@ import * as THREE from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { VRMLoaderPlugin, VRMUtils } from "@pixiv/three-vrm";
 
-// Distinct sample from Lumen Hall's twist sample — different look for independence.
+// Distinct from Lumen Hall (AliciaSolid): use pixiv sample + different lighting/pose.
 const VRM_URL =
-  "https://cdn.jsdelivr.net/gh/vrm-c/UniVRM@v0.128.1/Tests/Models/Alicia_vrm-0.51/AliciaSolid_vrm-0.51.vrm";
+  "https://pixiv.github.io/three-vrm/packages/three-vrm/examples/models/VRM1_Constraint_Twist_Sample.vrm";
 
 const canvas = document.querySelector("#vrm-canvas");
 const status = document.querySelector("#status");

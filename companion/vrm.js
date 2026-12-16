@@ -29,7 +29,8 @@ try {
   const gltf = await loader.loadAsync(VRM_URL);
   vrm = gltf.userData.vrm;
   VRMUtils.removeUnnecessaryVertices(gltf.scene);
-  VRMUtils.combineSkeletons(gltf.scene);
+  VRMUtils.removeUnnecessaryJoints(gltf.scene);
+  VRMUtils.rotateVRM0(vrm);
   // Tint-ish pose offset to feel different from Lumen's host presentation.
   vrm.scene.rotation.y = Math.PI + 0.15;
   vrm.scene.position.x = 0.05;
